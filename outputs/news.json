@@ -1,0 +1,35 @@
+{
+  "country": "India",
+  "headlines": [
+    {
+      "headline": "Cow products to cure cancer: MP govt spent Rs 3.5 cr on research; probe now puts scanner on where money went",
+      "url": "https://indianexpress.com/",
+      "news_summary": "An investigation has been launched into the expenditure of Rs 3.5 crore by the Madhya Pradesh government on research into cow products for cancer treatment, raising questions about the allocation and utilization of funds.",
+      "news_agency_name": "The Indian Express"
+    },
+    {
+      "headline": "\"Atmanirbhar Bharat” Backfires! India Forced To Import $8B German AIP Submarines After 10-Year Delay: OPED",
+      "url": "https://news.google.com/home?hl=en-IN&gl=IN&ceid=IN%3Aen",
+      "news_summary": "Reports suggest that India's self-reliance initiative, \"Atmanirbhar Bharat,\" may have faced setbacks, leading to a significant import of $8 billion worth of German AIP submarines after a decade-long delay, as indicated by OPED.",
+      "news_agency_name": "Google News"
+    },
+    {
+      "headline": "India will one day have hijab-clad woman as PM, says Owaisi; BJP slams his 'irresponsible' remark",
+      "url": "https://www.thehindu.com/news/national/",
+      "news_summary": "AIMIM chief Asaduddin Owaisi has stated that India will eventually have a Prime Minister wearing a hijab, a remark that has drawn sharp criticism from the BJP, which has labeled his statement as \"irresponsible.\"",
+      "news_agency_name": "The Hindu"
+    },
+    {
+      "headline": "I-PAC raids: ED moves SC over 'interference' from Mamata govt, Bengal files counter-petition caveat; HC hearing pushed to Jan 14.",
+      "url": "https://timesofindia.indiatimes.com/india",
+      "news_summary": "The Enforcement Directorate (ED) has approached the Supreme Court regarding alleged interference from the Mamata government in its investigations, with the West Bengal government filing a counter-petition. A High Court hearing on the matter has been postponed to January 14.",
+      "news_agency_name": "The Times of India"
+    },
+    {
+      "headline": "Gang With Links To China, Pak That Duped People Of Rs 100 Crore Busted.",
+      "url": "https://www.ndtv.com/latest",
+      "news_summary": "Authorities have busted a criminal gang with alleged connections to China and Pakistan that had defrauded individuals of approximately Rs 100 crore.",
+      "news_agency_name": "NDTV"
+    }
+  ]
+}

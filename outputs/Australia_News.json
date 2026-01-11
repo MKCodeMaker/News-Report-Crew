@@ -1,0 +1,35 @@
+{
+  "country": "Australia",
+  "headlines": [
+    {
+      "headline": "Victoria Bushfires LIVE: 11 major fires rage, 130 properties lost as State of Disaster declared; Total fire ban until Sunday / Tropical Cyclone Koji set to cross Queensland coast as Category 2 storm",
+      "url": "https://www.9news.com.au/",
+      "news_summary": "Victoria is currently battling extensive bushfires, with a State of Disaster declared due to 11 major fires and 130 properties lost, alongside a total fire ban until Sunday. Concurrently, Queensland is bracing for the arrival of Tropical Cyclone Koji, expected to make landfall as a Category 2 storm, posing a dual natural disaster threat to the country.",
+      "news_agency_name": "9News / Google News"
+    },
+    {
+      "headline": "Ex-Australia batter Martyn wakes up from coma in 'miracle' recovery.",
+      "url": "https://www.bbc.com/news/world/australia",
+      "news_summary": "Former Australian cricketer Darren Martyn has reportedly awoken from a coma, described as a 'miracle' recovery after being diagnosed with meningitis. Martyn, who played 67 Test matches, had been in a coma since late last year.",
+      "news_agency_name": "BBC News"
+    },
+    {
+      "headline": "Indonesia blocks Musk's Grok chatbot due to risk",
+      "url": "https://www.theguardian.com/australia-news",
+      "news_summary": "Indonesia has reportedly blocked Elon Musk's AI chatbot, Grok, citing unspecified risks associated with its operation. This move highlights ongoing concerns and regulatory scrutiny surrounding advanced AI technologies in various global jurisdictions.",
+      "news_agency_name": "The Guardian"
+    },
+    {
+      "headline": "The march to the Bondi massacre began at Sydney Town Hall",
+      "url": "https://www.theaustralian.com.au/",
+      "news_summary": "New details suggest the perpetrator of the recent Bondi Junction stabbing rampage initiated their actions from Sydney Town Hall. This revelation forms part of the ongoing investigation into the tragic incident that deeply impacted the community.",
+      "news_agency_name": "The Australian"
+    },
+    {
+      "headline": "US moves on Venezuela and Greenland might force Australia...",
+      "url": "https://www.theaustralian.com.au/",
+      "news_summary": "Geopolitical shifts, specifically new actions by the United States concerning Venezuela and Greenland, are anticipated to have potential policy implications or force strategic responses from Australia. The exact nature of these implications is yet to be fully detailed but suggests a ripple effect on international relations.",
+      "news_agency_name": "The Australian"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+reporting_task:
+  description: >
+    Your task is to do a web search and gather the top 5 headlines for {country}.
+    Once you have the headlines you have to perform 4 tasks on it:
+    1. Gather the headline and note it.
+    2. Also note the url of the headline source.
+    3. Summarize the news into one paragraph long summary.
+    4. Also note the name of the news agency that posted the news.
+
+    Make sure to get the latest news for {country} and summarize everything in a structured format.
+
+    IMPORTANT:
+    - Return ONLY valid JSON
+    - Do NOT write anything else
+    - Do NOT use markdown or ```json
+    - Output must start with { and end with }
+  
+
+  expected_output: >
+    Return a single JSON object with this structure:
+    {
+      "country": "{country}",
+      "headlines": [
+        {
+          "headline": "...",
+          "url": "...",
+          "news_summary": "...",
+          "news_agency_name": "..."
+        }
+      ]
+    }
+    IMPORTANT: 
+    - Return ONLY JSON, no markdown, no extra text.
+    - Use Serper tool only ONCE (1 search total)
+    - In that single search, fetch top 5 results
+    - Do NOT call the tool multiple times
+
+  agent: news_reporter
